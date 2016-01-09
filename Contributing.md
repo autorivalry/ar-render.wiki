@@ -1,7 +1,0 @@
-# Contributing
-
-## Waffle
-
-## Labels
-
-## Conventions 
